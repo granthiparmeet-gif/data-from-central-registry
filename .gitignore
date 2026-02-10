@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated output
+details/
+
+# Large / raw data
+com.txt
+com.txt.gz
+split_csv/

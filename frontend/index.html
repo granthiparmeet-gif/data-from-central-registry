@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Domain Keyword Analyzer</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Domain Keyword Analyzer</h1>
+      <p class="subtitle">Domain rules are processed per row, exclusions honored before counting, and records streamed from every CSV split.</p>
+      <section class="table-wrap">
+        <div class="input-section">
+          <p class="input-heading">Keyword input table</p>
+          <table class="keyword-table">
+            <thead>
+              <tr>
+                <th>Keyword</th>
+                <th>Contains Not</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="keywords-body"></tbody>
+          </table>
+          <div class="actions-row">
+            <button class="small-btn" id="add-row">Add row</button>
+          </div>
+        </div>
+        <div style="margin-top: 24px;">
+          <button class="primary-btn" id="analyze-btn">
+            Analyze Against CSV
+            <span id="analyze-loader" class="loader" style="display:none;"></span>
+          </button>
+          <p id="dataset-hint" class="analyze-msg">Data streamed from 50 split CSV files; exclusions apply before counting.</p>
+        </div>
+      </section>
+      <section id="results-section"></section>
+      <section id="detail-panel"></section>
+    </main>
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>
